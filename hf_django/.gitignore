@@ -1,0 +1,26 @@
+# Ignore Django-specific files
+*.pyc
+__pycache__/
+media/
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore operating system files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore database files
+db.sqlite3
+
+# Ignore virtual environment files
+env/
+venv/
+virtualenv/
+
+# Ignore migration files
+migrations/*.pyc
