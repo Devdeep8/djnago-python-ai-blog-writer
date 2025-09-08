@@ -16,7 +16,7 @@ Thumbs.db
 
 # Ignore database files
 db.sqlite3
-
+.env
 # Ignore virtual environment files
 env/
 venv/
